@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore software training and global certification programs at SLA Institute in Chennai.">
+
+    <title>SLA Institute | Software Training and Certification</title>
+
+    <link rel="stylesheet" href="SLA_WEBSITECSS.CSS">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="#" class="logo" aria-label="SLA Institute home">
+                <img
+                    src="https://www.slainstitute.com/wp-content/uploads/2025/08/SLANewLogo.webp"
+                    alt="SLA Institute logo">
+            </a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#demo">Courses</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#demo">Contact Us</a></li>
+                    <li><a href="#">Recruit Through Us</a></li>
+                    <li>
+                        <a href="#demo" class="nav-cta">
+                            Book a Demo Class
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <label for="site-search" class="visually-hidden">
+                    Search this website
+                </label>
+
+                <input
+                    type="search"
+                    id="site-search"
+                    class="search-input"
+                    placeholder="Search..."
+                    aria-label="Search this website">
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="courses">
+            <div class="container hero-grid">
+
+                <div class="hero-visual">
+                    <img
+                        src="https://www.slainstitute.com/wp-content/uploads/2024/06/GirlPostiveReviewShape.webp"
+                        alt="Student testimonial image"
+                        loading="eager">
+                </div>
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        Build Skills. Build Your Future.
+                    </p>
+
+                    <h1>
+                        Discover the
+                        <span class="highlight">Right</span>
+                        Learning Path
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        Get Job-Ready With Industry-Focused Training
+                    </h2>
+
+                    <p class="hero-description">
+                        Develop practical skills, learn from experienced
+                        professionals, and prepare for your next career
+                        opportunity with SLA Institute.
+                    </p>
+
+                    <p class="certification-text">
+                        Global Certification
+                    </p>
+
+                    <p class="hero-note">
+                        Authorised Global Training and Certification
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#demo" class="button button-primary">
+                            Explore Courses
+                        </a>
+
+                        <a href="#about" class="button button-secondary">
+                            Learn More
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Certification Banner -->
+        <section class="trust-banner" id="resources">
+            <div class="container">
+                <p>
+                    SLA is a Certiport-authorized Training &amp;
+                    Certification Partner.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- About Section and Demo Form -->
+        <section class="about-demo" id="about">
+            <div class="container about-grid">
+
+                <div class="about-content">
+
+                    <p class="section-eyebrow">
+                        Welcome to SLA Institute
+                    </p>
+
+                    <h2>
+                        The Best Software Training Institute in Chennai
+                    </h2>
+
+                    <p class="about-description">
+                        SLA is a software training and placement institute
+                        focused on practical IT education and career
+                        development. With over 20 years of experience in
+                        training and placement, the institute provides
+                        exposure to a wide range of technologies.
+                    </p>
+
+                    <p class="about-description">
+                        Training is delivered by IT professionals,
+                        helping students understand industry practices
+                        and build job-ready technical skills.
+                    </p>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-item">
+                            <h3>20+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <h3>70+</h3>
+                            <p>Technologies</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Hiring Partners</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Demo Class Form -->
+                <div class="form-card" id="demo">
+
+                    <p class="form-eyebrow">
+                        Start Your Journey
+                    </p>
+
+                    <h2>Book a Free Demo Class</h2>
+
+                    <p class="form-description">
+                        Share your details to enquire about a training program.
+                    </p>
+
+                    <form action="" method="post">
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                autocomplete="tel"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course">Course Interest</label>
+
+                            <input
+                                type="text"
+                                id="course"
+                                name="course"
+                                placeholder="Which course interests you?"
+                                required>
+                        </div>
+
+                        <button type="submit" class="button button-primary form-button">
+                            Request a Demo
+                        </button>
+
+                    </form>
+
+                    <p class="form-disclaimer">
+                        Your details can be connected to the institute's
+                        enquiry system.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 SLA Institute. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
