@@ -1,0 +1,149 @@
+
+// 1. PALINDROME
+console.log("1. PALINDROME");
+
+let str = "madam";
+let reverse = "";
+
+for (let i = str.length - 1; i >= 0; i--) {
+    reverse += str[i];
+}
+
+if (str === reverse) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
+
+
+// 2. ANAGRAM
+console.log("\n2. ANAGRAM");
+
+let str1 = "listen";
+let str2 = "silent";
+
+let a = str1.split("").sort().join("");
+let b = str2.split("").sort().join("");
+
+if (a === b) {
+    console.log("Anagram");
+} else {
+    console.log("Not Anagram");
+}
+
+
+// 3. REVERSE A STRING
+console.log("\n3. REVERSE STRING");
+
+let name = "javascript";
+let rev = "";
+
+for (let i = name.length - 1; i >= 0; i--) {
+    rev += name[i];
+}
+
+console.log(rev);
+
+
+// 4. PRIME NUMBER
+console.log("\n4. PRIME NUMBER");
+
+let num = 13;
+let count = 0;
+
+for (let i = 1; i <= num; i++) {
+    if (num % i === 0) {
+        count++;
+    }
+}
+
+if (count === 2) {
+    console.log("Prime Number");
+} else {
+    console.log("Not Prime");
+}
+
+
+// 5. SWAP TWO NUMBERS WITHOUT THIRD VARIABLE
+console.log("\n5. SWAPPING");
+
+let x = 10;
+let y = 20;
+
+x = x + y;
+y = x - y;
+x = x - y;
+
+console.log("x =", x);
+console.log("y =", y);
+
+
+// 6. ITERATE ARRAY USING FOR LOOP
+console.log("\n6. ARRAY ITERATION");
+
+let arr1 = [10, 20, 30, 40, 50];
+
+for (let i = 0; i < arr1.length; i++) {
+    console.log(arr1[i]);
+}
+
+
+// 7. BREAK STATEMENT
+console.log("\n7. BREAK");
+
+for (let i = 1; i <= 100; i++) {
+    if (i === 11) {
+        break;
+    }
+    console.log(i);
+}
+
+
+// 8. CONTINUE STATEMENT
+console.log("\n8. CONTINUE");
+
+for (let i = 1; i <= 10; i++) {
+    if (i === 5) {
+        continue;
+    }
+    console.log(i);
+}
+
+
+// 9. BCA, MCA, CSE
+console.log("\n9. COURSE ARRAY");
+
+let courses = ["BCA", "MCA", "Computer Science Engineering"];
+
+for (let i = 0; i < courses.length; i++) {
+    console.log(courses[i]);
+}
+
+
+// 10. FLATTEN NESTED ARRAY
+console.log("\n10. FLATTEN ARRAY");
+
+let arr2 = [1, 2, 3, [4, 5, 6], [7, 8, 9]];
+let result = [];
+
+for (let i = 0; i < arr2.length; i++) {
+    if (Array.isArray(arr2[i])) {
+        for (let j = 0; j < arr2[i].length; j++) {
+            result.push(arr2[i][j]);
+        }
+    } else {
+        result.push(arr2[i]);
+    }
+}
+
+console.log(result);
+
+
+// 11. ACCESS NESTED ARRAY ELEMENTS
+console.log("\n11. ACCESS ARRAY ELEMENTS");
+
+let arr3 = [1, 2, 3, [4, 5, 6], [7, 8, 9]];
+
+console.log("Second nested array:", arr3[4]);
+console.log("Third element of first nested array:", arr3[3][2]);
+console.log("Second element of second nested array:", arr3[4][1]);
